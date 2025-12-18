@@ -1,0 +1,398 @@
+.col-12 { grid-column: span 12; }
+.col-10 { grid-column: span 10; }
+.col-8  { grid-column: span 8; }
+.col-6  { grid-column: span 6; }
+.col-4  { grid-column: span 4; }
+.col-3  { grid-column: span 3; }
+
+@media (max-width: 1024px) {
+    .col-md-12 { grid-column: span 12; }
+    .col-md-8  { grid-column: span 8; }
+    .col-md-6  { grid-column: span 6; }
+    .col-md-4  { grid-column: span 4; }
+}
+
+@media (max-width: 768px) {
+    .col-sm-12 { grid-column: span 12; }
+    .col-sm-6  { grid-column: span 6; }
+}
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background: #1e293b;
+    color: white;
+    padding: 15px 20px;
+    height: 120px;
+    display: center;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+/* Logo */
+.logo {
+    flex: 1;
+    font-size: 20px;
+
+}
+
+/* Desktop menu */
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex: 2;
+    gap: 100px;
+    justify-content: center;   /* 👈 CENTER HERE */
+
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 1000;
+    font-size: 25px;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 2px;
+}
+
+
+.ibutton {
+    background-color: #38bdf8;  
+    color: white;
+    width: 200px;
+    height: 50px;
+    border-radius: 20px;
+}
+
+.card-btn {
+    background: transparent;
+    border: 2px solid #0ea5e9;
+    color: #0ea5e9;
+    padding: 10px 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+}
+
+.raw_button {
+    background: transparent;  
+    color: #38bdf8;
+    border-color: #38bdf8;
+    border: 2px solid #38bdf8;
+    width: 200px;
+    cursor: pointer;
+    height: 50px;
+    font-size: 15px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+
+}
+
+.first_div {
+    margin: 50px;
+}
+
+.first_div h2{
+    font-weight: 50;
+    font-size: 50px;
+    justify-content: center;
+    display: flex;
+}
+
+.first_div p{
+    font-weight: 20;
+    font-size: 20px;
+    justify-content: center;
+    display: flex;
+    margin: 30px;
+}
+
+.first_div_but{
+    justify-content: center;
+    display: flex;
+    margin: 30px;
+}
+
+.first_div_but button{
+    margin: 30px;
+}
+
+
+/* Contact page */
+
+.contact-container {
+    background: white;
+    padding: 25px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5f5;
+    border-radius: 4px;
+}
+
+
+button:hover {
+    background: #1d4ed8;
+}
+
+
+
+/* Services */
+
+/* VERY IMPORTANT */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background: #334155;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 180px;
+    z-index: 1000;
+}
+
+.dropdown {
+    position: relative;
+}
+
+/* Show dropdown when active */
+.dropdown-menu.active {
+    display: block;
+}
+
+.counter_div {
+    justify-content: center;
+    display: flex;
+    margin-bottom: none;
+}
+
+.counter_div h2 {
+    font-weight: 500;
+    color: #38bdf8;
+    font-size: 30px;
+    justify-content: center;
+    display: flex;
+    margin-top: none;
+    margin-right: 20px;
+
+}
+
+.count_div p{
+    margin-right: 50px;
+
+
+}
+
+/* Card */
+
+.feature-card {
+    background: #ffffff;
+    max-width: 380px;
+    padding: 30px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.card-logo {
+    height: 35px;
+    margin-bottom: 20px;
+}
+
+.card-text {
+    font-size: 15px;
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Feature list */
+.card-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+
+}
+
+.card-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 15px;
+    color: #334155;
+}
+
+/* Blue dot */
+.card-list li::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background: #0ea5e9;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Button */
+.card-btn {
+    background: transparent;
+    border: 2px solid #0ea5e9;
+    color: #0ea5e9;
+    padding: 10px 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+}
+
+.card-btn:hover {
+    background: #0ea5e9;
+    color: white;
+}
+
+.soln_grid {
+    padding: 200px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px; /* space between columns */
+}
+
+
+
+/* Footer */
+
+.footer {
+    background: #0f172a;
+    color: #cbd5f5;
+    padding: 40px 20px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    color: #cbd5f5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-section ul li a:hover {
+    color: #38bdf8;
+}
+
+.footer-bottom {
+    border-top: 1px solid #1e293b;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Solutions */
+
+
+
+/* 📱 Mobile styles */
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 65px;
+        right: 0;
+        background: #1e293b;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        display: none;
+    }
+
+    .nav-links li {
+        padding: 15px 0;
+        border-top: 1px solid #334155;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
