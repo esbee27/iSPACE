@@ -18,19 +18,15 @@
 }
 
 
-
-
-
-
 * {
     margin: 0;
     padding: 0;
+    color: #595959;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    font-family: Roboto;
 }
 
 .navbar {
-    background: #1e293b;
     color: white;
     padding: 15px 20px;
     height: 120px;
@@ -39,6 +35,7 @@
     justify-content: space-between;
 
 }
+
 
 
 /* Logo */
@@ -66,8 +63,9 @@
 }
 
 .nav-links a:hover {
-    color: #38bdf8;
+    color: #0369A9;
 }
+
 
 /* Hamburger */
 .hamburger {
@@ -86,7 +84,7 @@
 
 
 .ibutton {
-    background-color: #38bdf8;  
+    background-color: #0369A9;  
     color: white;
     width: 200px;
     height: 50px;
@@ -95,8 +93,8 @@
 
 .card-btn {
     background: transparent;
-    border: 2px solid #0ea5e9;
-    color: #0ea5e9;
+    border: 2px solid #0369A9;
+    color: #0369A9;
     padding: 10px 10px;
     border-radius: 20px;
     font-size: 15px;
@@ -107,9 +105,9 @@
 
 .raw_button {
     background: transparent;  
-    color: #38bdf8;
-    border-color: #38bdf8;
-    border: 2px solid #38bdf8;
+    color: #0369A9;
+    border-color: #0369A9;
+    border: 2px solid #0369A9;
     width: 200px;
     cursor: pointer;
     height: 50px;
@@ -121,6 +119,8 @@
 
 .first_div {
     margin: 50px;
+    background-image: url("images/AI\ Lagoon.png");
+
 }
 
 .first_div h2{
@@ -184,7 +184,7 @@ input, textarea {
 
 
 button:hover {
-    background: #1d4ed8;
+    background: #0369A9;
 }
 
 
@@ -304,12 +304,96 @@ button:hover {
 }
 
 .soln_grid {
+    background-color: #F5F6FF;
     padding: 200px;
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     gap: 24px; /* space between columns */
 }
 
+
+
+
+
+.container {
+  background: white;
+  width: 900px;
+  padding: 40px;
+  border-radius: 6px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #0b1a3a;
+}
+
+.logo span {
+  color: #ff7a00;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #555;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Content */
+.content h3 {
+  color: #0099ff;
+  margin-bottom: 15px;
+}
+
+.content ul {
+  list-style: none;
+}
+
+.content li {
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: #444;
+  position: relative;
+  padding-left: 18px;
+}
+
+.content li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #0099ff;
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* Button */
+.button-wrapper {
+  margin-top: 40px;
+}
+
+.enroll-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  background: #006bb3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.enroll-btn:hover {
+  background: #005a96;
+}
 
 
 /* Footer */
@@ -396,3 +480,17 @@ button:hover {
         display: flex;
     }
 }
+
+
+
+
+width: 261;
+height: 60;
+angle: 0 deg;
+opacity: 1;
+border-radius: 16px;
+padding-top: 16px;
+padding-right: 24px;
+padding-bottom: 16px;
+padding-left: 24px;
+gap: 10px;

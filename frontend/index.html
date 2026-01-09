@@ -4,177 +4,265 @@
     <meta charset="UTF-8">
     <title>Responsive Navbar</title>
     <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
 </head>
 <body>
 
-<nav class="navbar">
-    <div class="logo"><img src="images/ispace-logo (1).png" style="width: 150px; height: 50px;" alt="iSPACE logo"></div>
+<div class="first_div">
+    <nav class="navbar">
+        <div class="logo"><img src="images/ispace-logo (1).png" style="width: 150px; height: 50px;" alt="iSPACE logo"></div>
 
-    <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="solutions.html">Solutions</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="contact.html">Contact</a></li>
 
-        <li class="dropdown">
-            <a href="#" id="servicesBtn">Services</a>
-            <ul class="dropdown-menu" id="servicesMenu">
-                <li><a href="#">iCoding</a></li>
-                <li><a href="#">RoboSpace</a></li>
-                <li><a href="#">iDesign</a></li>
+            <li class="dropdown">
+                <a href="#" id="servicesBtn">Services</a>
+                <ul class="dropdown-menu" id="servicesMenu">
+                    <li><a href="#">iCoding</a></li>
+                    <li><a href="#">RoboSpace</a></li>
+                    <li><a href="#">iDesign</a></li>
+                </ul>
+            </li>
+
+            <button class="ibutton">Get started</button>
+        </ul>
+
+
+        <!-- Hamburger (mobile only) -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+
+    <!-- Body -->
+
+    <div class="first_d">
+
+        <h2>Transform Education with</h2>
+        <h2 style="color: #38bdf8;">Smart Technology</h2>
+
+        <p>Comprehensive edTech Solution for Modern Institutions. Manage, learn, track and secure your environment with our integrated platforms.</p>
+
+    </div>
+
+
+    <div class="first_div_but">
+        <button class="ibutton">Explore Solutions</button>
+        <button class="raw_button">Watch Demo -></button>     
+    </div>
+
+    <div class="counter_div">
+        <div class="count_div">
+            <h2 class="counter" data-target="100">0</h2>
+            <p class="">Uptime</p>
+        </div>
+
+
+        <div class="count_div">
+            <h2 class="counter" data-target="50">0</h2>
+            <p class="">Active Students</p>
+        </div>
+
+        <div class="count_div">
+            <h2 class="counter" data-target="75">0</h2>
+            <p class="">Educational Institutions</p>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Feature Card -->
+<div class="soln" style="background-color: #f5f6ff;">
+
+    <div class="first_d">
+        <h2 style="color: blue;">OUR SOLUTIONS</h2>
+        <p>Integrated technology solutions designed to streamline educational operations, enhance learning experiences and ensure institutional security.</p>
+    </div>
+
+    <div class="soln_grid">
+        <!-- Cards -->
+
+        <div class="feature-card col-6 col-md-6 col-sm-12" >
+            <img src="images/PROSKOOL LOGO.png" alt="ProSkool Logo" class="card-logo">
+
+            <p class="card-text">
+                A unique, secured school Information Management Software
+                that cuts across every area of school life.
+            </p>
+
+            <ul class="card-list">
+                <li>Student Information System</li>
+                <li>Attendance Management</li>
+                <li>Grade & Report Cards</li>
+                <li>Parent Portal</li>
             </ul>
-        </li>
 
-        <button class="ibutton">Get started</button>
-    </ul>
+            <button class="raw_button">
+                Get Started →
+            </button>
+        </div>
+
+        <!-- Cards -->
+
+        <div class="feature-card col-6 col-md-6 col-sm-12">
+            <img src="images/PROLEARN LOGO.png" alt="ProLearn Logo" class="card-logo">
+
+            <p class="card-text">
+                A unique, secured school Information Management Software
+                that cuts across every area of school life.
+            </p>
+
+            <ul class="card-list">
+                <li>Student Information System</li>
+                <li>Attendance Management</li>
+                <li>Grade & Report Cards</li>
+                <li>Parent Portal</li>
+            </ul>
+
+            <button class="raw_button">
+                Get Started →
+            </button>
+        </div>
+
+        <!-- Cards -->
+
+        <div class="feature-card col-6 col-md-6 col-sm-12">
+            <img src="images/PROTRACK LOGO.png" alt="ProSkool Logo" class="card-logo">
+
+            <p class="card-text">
+                A unique, secured school Information Management Software
+                that cuts across every area of school life.
+            </p>
+
+            <ul class="card-list">
+                <li>Student Information System</li>
+                <li>Attendance Management</li>
+                <li>Grade & Report Cards</li>
+                <li>Parent Portal</li>
+            </ul>
+
+            <button class="raw_button">
+                Get Started →
+            </button>
+        </div>
+
+        <!-- Cards -->
+
+        <div class="feature-card col-6 col-md-6 col-sm-12">
+            <img style="width: 130px; height: 80px;" src="images/PROINVENT COLORED.png" alt="ProSkool Logo" class="card-logo">
+
+            <p class="card-text">
+                A unique, secured school Information Management Software
+                that cuts across every area of school life.
+            </p>
+
+            <ul class="card-list">
+                <li>Student Information System</li>
+                <li>Attendance Management</li>
+                <li>Grade & Report Cards</li>
+                <li>Parent Portal</li>
+            </ul>
+
+            <button class="raw_button">
+                Get Started →
+            </button>
+        </div>
+
+        <button class="ibutton" style="align-items: center; justify-content: center; display: flex;">Explore Solutions</button>
+
+</div>
 
 
-    <!-- Hamburger (mobile only) -->
-    <div class="hamburger" id="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <img src="images/ispace-logo (1).png" alt="">
+      <p class="subtitle">
+        Hands-on robotics training with hardware programming, sensor integration,
+        and automation systems and AI.
+      </p>
     </div>
-</nav>
 
-
-<!-- Body -->
-
-<div class="first_div">
-
-    <h2>Transform Education with</h2>
-    <h2 style="color: #38bdf8;">Smart Technology</h2>
-
-    <p>Comprehensive edTech Solution for Modern Institutions. Manage, learn, track and secure your environment with our integrated platforms.</p>
-
-</div>
-
-
-<div class="first_div_but">
-    <button class="ibutton">Explore Solutions</button>
-    <button class="raw_button">Watch Demo -></button>     
-</div>
-
-<div class="counter_div">
-    <div class="counter">
-        <h2 class="" data-target="100">0+</h2>
-        <p class="">Uptime</p>
+    <!-- Content -->
+    <div class="content">
+      <h3>What You’ll Learn:</h3>
+      <ul>
+        <li>Hardware Programming</li>
+        <li>Drone Technology</li>
+        <li>IoT</li>
+        <li>Artificial Intelligence</li>
+      </ul>
     </div>
 
+    <!-- Button -->
+    <div class="button-wrapper">
+      <button class="enroll-btn">Enroll Now →</button>
+    </div>
+  </div>
 
-    <div class="counter">
-        <h2 class="" data-target="50">0k+</h2>
-        <p class="">Active Students</p>
+
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <img src="images/Robospace trans black (1) 1.png" alt="">
+      <p class="subtitle">
+        Hands-on robotics training with hardware programming, sensor integration,
+        and automation systems and AI.
+      </p>
     </div>
 
-    <div class="counter">
-        <h2 class="" data-target="75">0+</h2>
-        <p class="">Educational Institutions</p>
-    </div>
-</div>
-
-
-<div class="first_div">
-
-    <h2 style="color: blue;">Our Solutions</h2>
-
-    <p>Comprehensive edTech Solution for Modern Institutions. Manage, learn, track and secure your environment with our integrated platforms.</p>
-
-</div>
-
-
-<div class="first_div_but">
-    <button class="ibutton">Explore Solutions</button>
-    <button class="raw_button">Watch Demo</button>
-       
-</div>
-
-
-
-<div class="counter_div">
-    <div class="counter">
-        <h2 class="" data-target="100">0+</h2>
-        <p class="">Uptime</p>
+    <!-- Content -->
+    <div class="content">
+      <h3>What You’ll Learn:</h3>
+      <ul>
+        <li>Hardware Programming</li>
+        <li>Drone Technology</li>
+        <li>IoT</li>
+        <li>Artificial Intelligence</li>
+      </ul>
     </div>
 
+    <!-- Button -->
+    <div class="button-wrapper">
+      <button class="enroll-btn">Enroll Now →</button>
+    </div>
+  </div>
 
-    <div class="counter">
-        <h2 class="" data-target="50">0k+</h2>
-        <p class="">Active Students</p>
+
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+        <img src="images/Frame 36.png" alt="">
+      <p class="subtitle">
+        Hands-on robotics training with hardware programming, sensor integration,
+        and automation systems and AI.
+      </p>
     </div>
 
-    <div class="counter">
-        <h2 class="" data-target="75">0+</h2>
-        <p class="">Educational Institutions</p>
+    <!-- Content -->
+    <div class="content">
+      <h3>What You’ll Learn:</h3>
+      <ul>
+        <li>Hardware Programming</li>
+        <li>Drone Technology</li>
+        <li>IoT</li>
+        <li>Artificial Intelligence</li>
+      </ul>
     </div>
-</div>
 
-
-<!-- Cards -->
-
-<div class="feature-card">
-    <img src="logo.png" alt="ProSkool Logo" class="card-logo">
-
-    <p class="card-text">
-        A unique, secured school Information Management Software
-        that cuts across every area of school life.
-    </p>
-
-    <ul class="card-list">
-        <li>Student Information System</li>
-        <li>Attendance Management</li>
-        <li>Grade & Report Cards</li>
-        <li>Parent Portal</li>
-    </ul>
-
-    <button class="card-btn">
-        Get Started →
-    </button>
-</div>
-
-<!-- Cards -->
-
-<div class="feature-card">
-    <img src="logo.png" alt="ProSkool Logo" class="card-logo">
-
-    <p class="card-text">
-        A unique, secured school Information Management Software
-        that cuts across every area of school life.
-    </p>
-
-    <ul class="card-list">
-        <li>Student Information System</li>
-        <li>Attendance Management</li>
-        <li>Grade & Report Cards</li>
-        <li>Parent Portal</li>
-    </ul>
-
-    <button class="card-btn">
-        Get Started →
-    </button>
-</div>
-
-<!-- Cards -->
-
-<div class="feature-card">
-    <img src="logo.png" alt="ProSkool Logo" class="card-logo">
-
-    <p class="card-text">
-        A unique, secured school Information Management Software
-        that cuts across every area of school life.
-    </p>
-
-    <ul class="card-list">
-        <li>Student Information System</li>
-        <li>Attendance Management</li>
-        <li>Grade & Report Cards</li>
-        <li>Parent Portal</li>
-    </ul>
-
-    <button class="card-btn">
-        Get Started →
-    </button>
-</div>
+    <!-- Button -->
+    <div class="button-wrapper">
+      <button class="enroll-btn">Enroll Now →</button>
+    </div>
+  </div>
 
 
 <!-- Footer -->
